@@ -13,7 +13,7 @@
     IDBKeyRange
     IDBObjectStore
     IDBObjectStoreSync
-    IDBOpenDBRequest
+    ~~ IDBOpenDBRequest ~~
     IDBRequest
     IDBTransaction
     IDBTransactionSync

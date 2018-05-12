@@ -6,7 +6,7 @@
     IDBDatabaseSync
     IDBEnvironment
     IDBEnvironmentSync
-    IDBFactory
+    ~~IDBFactory~~ 
     IDBFactorySync
     IDBIndex
     IDBIndexSync

@@ -1,0 +1,21 @@
+
+    IDBCursor
+    IDBCursorSync
+    IDBCursorWithValue
+    IDBDatabase
+    IDBDatabaseException
+    IDBDatabaseSync
+    IDBEnvironment
+    IDBEnvironmentSync
+    IDBFactorySync
+    IDBIndex
+    IDBIndexSync
+    IDBKeyRange
+    IDBObjectStore
+    IDBObjectStoreSync
+    IDBOpenDBRequest
+    IDBRequest
+    IDBTransaction
+    IDBTransactionSync
+    IDBVersionChangeEvent
+    IDBVersionChangeRequest

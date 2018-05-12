@@ -1,4 +1,3 @@
-
     IDBCursor
     IDBCursorSync
     IDBCursorWithValue
@@ -7,6 +6,7 @@
     IDBDatabaseSync
     IDBEnvironment
     IDBEnvironmentSync
+    IDBFactory
     IDBFactorySync
     IDBIndex
     IDBIndexSync
